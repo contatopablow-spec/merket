@@ -1,0 +1,2 @@
+"""Aplicativo desktop de cobranca."""
+
