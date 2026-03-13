@@ -1,37 +1,43 @@
-# App de Cobranca Local
+# Mercado Livre Store Demo
 
-Aplicativo desktop local em Python para controlar clientes, emprestimos, pagamentos, alertas e cobrancas.
+Projeto full stack com vitrine estilo Mercado Livre, pagina de produto, checkout em etapas, painel admin e backend Express para configuracao da loja e integracao Pix via PortaPay.
 
-## O que o MVP cobre
+## O que esta pronto
 
-- Cadastro de clientes com telefone, documento, endereco, contato alternativo, observacoes, score e limite sugerido.
-- Anexo local de foto ou documento, copiado para `app/uploads/`.
-- Controle de emprestimos com taxa de juros diaria, semanal, mensal ou fixa.
-- Simulacao do total a pagar antes de salvar o emprestimo.
-- Registro de pagamentos com saldo restante e multa automatica de 2% para contratos vencidos.
-- Dashboard financeiro com total emprestado, a receber, recebido, juros acumulados, clientes ativos e inadimplentes.
-- Alertas de vencimento hoje, amanha, atrasados e calendario de cobrancas.
-- Ferramentas de cobranca: mensagem automatica, atalho para WhatsApp, comprovante de divida e exportacao de devedores em CSV.
-- Marcacao manual de emprestimos renegociados.
+- Home/store com hero, categorias, secoes de produtos e ofertas.
+- Pagina de produto com galeria, vendedor, frete, reviews, perguntas e CTA de compra.
+- Checkout com entrega, data, pagamento, faturamento, revisao e etapa final de Pix.
+- Painel admin para personalizar logo, banners, categorias, produtos, rodape e configuracoes de pagamento.
+- API Express com busca de itens, detalhes de produto, uploads, configuracao da loja e endpoints de pagamento/postback.
+
+## Estrutura
+
+- `src/`: frontend React.
+- `api/`: backend Express e armazenamento local.
 
 ## Como executar
 
-```powershell
-python -m app.main
+```bash
+npm install
+npm run start:api
+npm start
 ```
 
-O banco `cobranca.db` sera criado automaticamente na raiz do projeto.
+- Frontend: `http://localhost:3000`
+- API: `http://localhost:8000`
+- Admin: `http://localhost:3000/admin`
 
-## Como rodar os testes
+## Scripts
 
-```powershell
-python -m unittest discover -s tests -v
+```bash
+npm start
+npm run start:api
+npm run build
+npm test -- --watchAll=false
 ```
 
-## Regras atuais do MVP
+## Observacoes
 
-- Juros `fixo`: aplica a taxa uma vez.
-- Juros `diario`: aplica a taxa por dia entre emprestimo e vencimento.
-- Juros `semanal`: aplica a taxa por semana arredondando para cima.
-- Juros `mensal`: aplica a taxa por blocos de 30 dias arredondando para cima.
-- Multa por atraso: 2% sobre o saldo base em aberto.
+- O backend le a porta a partir de `api/.env`.
+- Uploads e configuracoes persistidas localmente ficam fora do Git por padrao.
+- Quando nao existe configuracao salva no backend, a loja carrega dados padrao de demonstracao.
