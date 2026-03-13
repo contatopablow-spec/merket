@@ -1,0 +1,335 @@
+.offers-section {
+    width: 100%;
+    padding: 8px 24px 0;
+}
+
+.offers-shell {
+    width: 1240px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.offers-layout {
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr);
+    gap: 18px;
+    align-items: stretch;
+}
+
+.offers-featured-card,
+.offers-carousel-panel {
+    background-color: #fff;
+    border-radius: 24px;
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.08);
+}
+
+.offers-featured-card {
+    padding: 24px 24px 22px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.offers-empty-state {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 220px;
+    padding: 18px;
+    border-radius: 20px;
+    background: linear-gradient(180deg, #fafafa 0%, #f5f5f5 100%);
+    color: #6c6c6c;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.offers-featured-card:hover,
+.offers-product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.offers-featured-label,
+.offers-panel-eyebrow {
+    display: inline-flex;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background-color: #fff0a1;
+    color: #7a5a00;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.offers-featured-image-wrap,
+.offers-card-image-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, #fafafa 0%, #f5f5f5 100%);
+    border-radius: 20px;
+}
+
+.offers-featured-image-wrap {
+    height: 220px;
+    margin: 16px 0 18px;
+}
+
+.offers-featured-image-wrap img,
+.offers-card-image-wrap img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.offers-featured-copy h3,
+.offers-card-copy h3,
+.offers-panel-header h2 {
+    margin: 0;
+    color: #222;
+}
+
+.offers-featured-copy h3 {
+    font-size: 22px;
+    line-height: 1.35;
+}
+
+.offers-old-price {
+    display: block;
+    margin-top: 14px;
+    color: #8a8a8a;
+    font-size: 14px;
+    text-decoration: line-through;
+}
+
+.offers-price-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.offers-price-row strong,
+.offers-card-copy strong {
+    color: #222;
+    font-size: 31px;
+    line-height: 1;
+}
+
+.offers-discount-badge,
+.offers-mini-discount {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background-color: #e7f8ef;
+    color: #00a650;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.offers-installment,
+.offers-shipping {
+    margin: 10px 0 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.offers-installment {
+    color: #3483fa;
+}
+
+.offers-shipping {
+    color: #00a650;
+    font-weight: bold;
+}
+
+.offers-shipping svg {
+    margin-right: 6px;
+}
+
+.offers-carousel-panel {
+    padding: 22px 24px 24px;
+}
+
+.offers-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.offers-panel-header h2 {
+    margin-top: 10px;
+    font-size: 28px;
+}
+
+.offers-carousel-surface {
+    position: relative;
+    padding: 0 28px;
+}
+
+.offers-clip {
+    overflow: hidden;
+}
+
+.offers-viewport {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 10px 2px 12px;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    scroll-padding-left: 2px;
+}
+
+.offers-viewport::-webkit-scrollbar {
+    display: none;
+}
+
+.offers-track {
+    display: flex;
+    gap: 16px;
+}
+
+.offers-product-card {
+    flex: 0 0 calc(25% - 12px);
+    min-height: 380px;
+    padding: 18px 18px 20px;
+    border-radius: 22px;
+    background: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.offers-card-image-wrap {
+    position: relative;
+    height: 170px;
+    margin-bottom: 16px;
+}
+
+.offers-mini-discount {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+}
+
+.offers-card-copy h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    min-height: 72px;
+}
+
+.offers-card-copy strong {
+    display: block;
+    margin-top: 8px;
+    font-size: 24px;
+}
+
+.offers-card-copy .offers-old-price {
+    margin-top: 10px;
+}
+
+.offers-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.96);
+    color: #333;
+    font-size: 24px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+    cursor: pointer;
+    z-index: 2;
+}
+
+.offers-arrow.left {
+    left: -8px;
+}
+
+.offers-arrow.right {
+    right: -8px;
+}
+
+.offers-arrow.disabled {
+    opacity: 0.35;
+    cursor: default;
+}
+
+@media (max-width: 1100px) {
+    .offers-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .offers-featured-card {
+        display: grid;
+        grid-template-columns: 260px minmax(0, 1fr);
+        gap: 20px;
+        align-items: center;
+    }
+
+    .offers-featured-image-wrap {
+        margin: 0;
+        height: 200px;
+    }
+
+    .offers-product-card {
+        flex-basis: calc(33.3334% - 10.67px);
+        min-height: 360px;
+    }
+}
+
+@media (max-width: 768px) {
+    .offers-section {
+        padding: 0 16px;
+    }
+
+    .offers-featured-card {
+        grid-template-columns: 1fr;
+    }
+
+    .offers-carousel-panel {
+        padding: 20px 18px 20px;
+    }
+
+    .offers-carousel-surface {
+        padding: 0;
+    }
+
+    .offers-product-card {
+        flex-basis: calc(50% - 8px);
+        min-height: 340px;
+    }
+
+    .offers-arrow {
+        display: none;
+    }
+}
+
+@media (max-width: 520px) {
+    .offers-product-card {
+        flex-basis: 82%;
+        min-height: 320px;
+    }
+
+    .offers-panel-header h2 {
+        font-size: 24px;
+    }
+
+    .offers-featured-copy h3 {
+        font-size: 20px;
+    }
+
+    .offers-featured-card,
+    .offers-carousel-panel {
+        border-radius: 20px;
+    }
+}

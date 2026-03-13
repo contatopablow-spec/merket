@@ -1,0 +1,177 @@
+{
+  "storeName": "Mercado Livre Admin",
+  "logoDataUrl": "",
+  "payment": {
+    "provider": "portapay",
+    "enabled": false,
+    "apiHost": "api.shieldtecnologia.com",
+    "publicKey": "",
+    "secretKey": "",
+    "postbackUrl": "",
+    "returnUrl": "",
+    "pixExpiresInDays": "1"
+  },
+  "carouselSlides": [
+    {
+      "id": "slide-1",
+      "src": "http://localhost:8000/uploads/carousel/1-1773085586199-7yni0t.webp",
+      "alt": "Banner principal 1"
+    },
+    {
+      "id": "slide-3",
+      "src": "http://localhost:8000/uploads/carousel/3-1773085598533-2koge0.webp",
+      "alt": "Banner principal 3"
+    },
+    {
+      "id": "slide-4",
+      "src": "http://localhost:8000/uploads/carousel/5-1773085611948-0gm727.webp",
+      "alt": "Banner principal 4"
+    },
+    {
+      "id": "slide-5",
+      "src": "http://localhost:8000/uploads/carousel/6-1773085620550-9s48yb.webp",
+      "alt": "Banner principal 5"
+    },
+    {
+      "id": "slide-1773118645888",
+      "src": "http://localhost:8000/uploads/carousel/banner-modelos-1773118644643-ar6ioe.webp",
+      "alt": "Novo banner"
+    }
+  ],
+  "footer": {
+    "title": "Atendimento",
+    "description": "Personalize sua loja, organize categorias e deixe o rodape com a cara da plataforma.",
+    "email": "suporte@lojademo.com",
+    "phone": "(11) 4004-0000",
+    "copyright": "2026 Loja Demo. Todos os direitos reservados."
+  },
+  "products": [
+    {
+      "id": "featured-offer",
+      "image": "http://localhost:8000/uploads/offers/pneus_sem_fundo-1773086660649-67tn4t.webp",
+      "gallery": [
+        "http://localhost:8000/uploads/offers/pneus_sem_fundo-1773086660649-67tn4t.webp"
+      ],
+      "description": "",
+      "seller": "Audio Prime",
+      "sellerLogo": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20160%20160%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22sellerBg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23edf4ff%22%20%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23ffffff%22%20%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2280%22%20r%3D%2276%22%20fill%3D%22url(%23sellerBg)%22%20%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2280%22%20r%3D%2258%22%20fill%3D%22%233483fa%22%20fill-opacity%3D%220.18%22%20%2F%3E%3Ctext%20x%3D%2280%22%20y%3D%2294%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%23333333%22%3EAP%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "title": "Kit 4 Pneus 195/55R15 Continental PowerContact 2 85H Aro 15",
+      "category": "Tecnologia",
+      "originalPrice": "2234",
+      "currentPrice": "1697.84",
+      "discountPercent": "24",
+      "installments": "12",
+      "shipping": "Frete gratis",
+      "query": "Kit 4 Pneus 195/55R15 Continental PowerContact 2 85H Aro 15"
+    },
+    {
+      "id": "product-1773090360918",
+      "image": "http://localhost:8000/uploads/products/d_nq_np_2x_833031-mla99452331554_112025-f-1773090329666-90lq7t.webp",
+      "gallery": [
+        "http://localhost:8000/uploads/products/d_nq_np_2x_833031-mla99452331554_112025-f-1773090329666-90lq7t.webp"
+      ],
+      "description": "",
+      "seller": "Altas Horas",
+      "sellerLogo": "http://localhost:8000/uploads/sellers/chatgpt-image-5_03_2026-09_00_37-1773123140826-c9uum7.webp",
+      "title": "Kit de 2 pneus Bridgestone Ecopia EP150 P 18555R16 83 V",
+      "category": "Bridgestone",
+      "originalPrice": "2250",
+      "currentPrice": "450.00",
+      "discountPercent": "80",
+      "installments": "12",
+      "shipping": "Frete gratis",
+      "query": "Kit de 2 pneus Bridgestone Ecopia EP150 P 18555R16 83 V"
+    }
+  ],
+  "featuredOfferId": "",
+  "selectionOfferIds": [],
+  "featuredOffer": {
+    "id": "product-1773090360918",
+    "image": "http://localhost:8000/uploads/products/d_nq_np_2x_833031-mla99452331554_112025-f-1773090329666-90lq7t.webp",
+    "gallery": [
+      "http://localhost:8000/uploads/products/d_nq_np_2x_833031-mla99452331554_112025-f-1773090329666-90lq7t.webp"
+    ],
+    "description": "",
+    "seller": "Altas Horas",
+    "sellerLogo": "http://localhost:8000/uploads/sellers/chatgpt-image-5_03_2026-09_00_37-1773123140826-c9uum7.webp",
+    "title": "Kit de 2 pneus Bridgestone Ecopia EP150 P 18555R16 83 V",
+    "category": "Bridgestone",
+    "originalPrice": "2250",
+    "currentPrice": "450.00",
+    "discountPercent": "80",
+    "installments": "12",
+    "shipping": "Frete gratis",
+    "query": "Kit de 2 pneus Bridgestone Ecopia EP150 P 18555R16 83 V"
+  },
+  "offers": [],
+  "categories": [
+    {
+      "id": "category-1773085413264",
+      "name": "Michelin",
+      "description": "Fabricante francesa considerada uma das líderes mundiais. Famosa por pneus de alta durabilidade, eficiência energética e tecnologia avançada.",
+      "image": "http://localhost:8000/uploads/categories/pneu_sem_fundo-1773085411441-h46itf.webp"
+    },
+    {
+      "id": "category-1773085442215",
+      "name": "Bridgestone",
+      "description": "Empresa japonesa e uma das maiores do mundo. Reconhecida pela confiabilidade e grande presença em equipamentos originais de montadoras.",
+      "image": "http://localhost:8000/uploads/categories/pneu_bridgestone_sem_fundo-1773085440580-rys0dm.webp"
+    },
+    {
+      "id": "category-1773085463464",
+      "name": "Goodyear",
+      "description": "Marca americana tradicional com forte atuação global. Conhecida por pneus equilibrados em desempenho, conforto e segurança.",
+      "image": "http://localhost:8000/uploads/categories/pneu_goodyear_sem_fundo-1773085462331-ra6wno.webp"
+    },
+    {
+      "id": "category-1773085481824",
+      "name": "Pirelli",
+      "description": "Fabricante italiana focada em pneus de alto desempenho. Muito associada a carros esportivos e competições automobilísticas.",
+      "image": "http://localhost:8000/uploads/categories/pneus_pirelli_sem_fundo-1773085480745-ng8xc2.webp"
+    },
+    {
+      "id": "category-1773085803752",
+      "name": "Continental",
+      "description": "Empresa alemã de tecnologia automotiva. Seus pneus são conhecidos por excelente aderência, segurança e inovação.",
+      "image": "http://localhost:8000/uploads/categories/pneus_continental_sem_fundo-1773085801399-upxdrw.webp"
+    },
+    {
+      "id": "category-1773085972409",
+      "name": "Dunlop",
+      "description": "Marca histórica do setor automotivo. Possui forte presença em pneus esportivos e também em motos.",
+      "image": "http://localhost:8000/uploads/categories/pneus_dunlop_sem_fundo-1773085970961-lmtbd1.webp"
+    },
+    {
+      "id": "category-1773086096904",
+      "name": "Hankook",
+      "description": "Fabricante sul-coreana que cresceu rapidamente no mercado global. Destaca-se pelo bom custo-benefício e tecnologia moderna.",
+      "image": "http://localhost:8000/uploads/categories/pneu_hankook_sem_fundo-1773086095486-44jcxe.webp"
+    },
+    {
+      "id": "category-1773086227880",
+      "name": "Yokohama",
+      "description": "Marca japonesa com tradição em pneus de performance e também em aplicações industriais e comerciais.",
+      "image": "http://localhost:8000/uploads/categories/pneu_yokohama_sem_fundo-1773086226950-3thfkg.webp"
+    }
+  ],
+  "comments": [
+    {
+      "id": "comment-1",
+      "name": "Carlos",
+      "stars": "5",
+      "comment": "Excelente produto, entrega rapida e otimo custo-beneficio."
+    },
+    {
+      "id": "comment-2",
+      "name": "Fernanda",
+      "stars": "4",
+      "comment": "Boa qualidade e bem silencioso durante o uso."
+    },
+    {
+      "id": "comment-1773114532331",
+      "name": "hacker",
+      "stars": "5",
+      "comment": "teste"
+    }
+  ]
+}

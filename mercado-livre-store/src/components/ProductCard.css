@@ -1,0 +1,116 @@
+.product-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 380px;
+    padding: 18px 18px 20px;
+    border-radius: 22px;
+    background: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    scroll-snap-align: start;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.product-card-image-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 160px;
+    padding: 10px;
+    margin-bottom: 16px;
+}
+
+.product-card-image {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.product-card-discount {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background-color: #e7f8ef;
+    color: #00a650;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.product-card-copy {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.product-card-copy h3 {
+    margin: 0;
+    min-height: 72px;
+    color: #222;
+    font-size: 17px;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.product-card-old-price {
+    display: block;
+    margin-top: 10px;
+    color: #8a8a8a;
+    font-size: 14px;
+    text-decoration: line-through;
+}
+
+.product-card-copy strong {
+    display: block;
+    margin-top: 8px;
+    color: #222;
+    font-size: 24px;
+    line-height: 1;
+}
+
+.product-card-installment,
+.product-card-shipping {
+    margin: 10px 0 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.product-card-installment {
+    color: #3483fa;
+}
+
+.product-card-shipping {
+    color: #00a650;
+    font-weight: bold;
+}
+
+@media (max-width: 1100px) {
+    .product-card {
+        min-height: 360px;
+    }
+}
+
+@media (max-width: 768px) {
+    .product-card {
+        min-height: 340px;
+    }
+
+    .product-card-copy h3 {
+        min-height: 64px;
+        font-size: 16px;
+    }
+}

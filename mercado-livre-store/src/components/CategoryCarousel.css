@@ -1,0 +1,123 @@
+.category-carousel-overlap {
+    position: relative;
+    z-index: 4;
+    width: 100%;
+    margin-top: -110px;
+    padding: 0 24px 28px;
+}
+
+.category-carousel-overlap.without-hero {
+    margin-top: 0;
+    padding-top: 18px;
+}
+
+.category-carousel-shell {
+    width: 1240px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.category-carousel-surface {
+    position: relative;
+    padding: 18px 0 30px;
+    background: linear-gradient(to bottom, rgba(238, 238, 238, 0) 0, rgba(238, 238, 238, 0) 92px, #eeeeee 92px, #eeeeee 100%);
+}
+
+.category-carousel-clip {
+    overflow: hidden;
+    padding: 0 2px;
+}
+
+.category-carousel-viewport {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 14px 0 30px;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    scroll-padding-left: 2px;
+}
+
+.category-carousel-viewport::-webkit-scrollbar {
+    display: none;
+}
+
+.category-carousel-track {
+    display: flex;
+    gap: 16px;
+}
+
+.category-carousel-arrow {
+    position: absolute;
+    top: 134px;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.96);
+    color: #333;
+    font-size: 24px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+    cursor: pointer;
+    z-index: 2;
+}
+
+.category-carousel-arrow.left {
+    left: -22px;
+}
+
+.category-carousel-arrow.right {
+    right: -22px;
+}
+
+.category-carousel-arrow.disabled {
+    opacity: 0.35;
+    cursor: default;
+}
+
+@media (max-width: 1100px) {
+    .category-carousel-surface {
+        padding-bottom: 26px;
+    }
+}
+
+@media (max-width: 768px) {
+    .category-carousel-overlap {
+        margin-top: -58px;
+        padding: 0 16px 22px;
+    }
+
+    .category-carousel-overlap.without-hero {
+        margin-top: 0;
+        padding-top: 14px;
+    }
+
+    .category-carousel-surface {
+        padding: 14px 0 18px;
+        background: linear-gradient(to bottom, rgba(238, 238, 238, 0) 0, rgba(238, 238, 238, 0) 78px, #eeeeee 78px, #eeeeee 100%);
+    }
+
+    .category-carousel-clip {
+        padding: 0;
+    }
+
+    .category-carousel-arrow {
+        display: none;
+    }
+}
+
+@media (max-width: 520px) {
+    .category-carousel-overlap {
+        margin-top: -48px;
+        padding-bottom: 18px;
+    }
+
+    .category-carousel-viewport {
+        padding-left: 6px;
+        padding-right: 6px;
+        scroll-padding-left: 6px;
+    }
+}

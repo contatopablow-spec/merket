@@ -1,0 +1,215 @@
+.home-shell {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-carousel {
+    position: relative;
+    width: 100%;
+    height: 538px;
+    overflow: hidden;
+    background-color: #eeeeee;
+}
+
+.hero-carousel::before,
+.hero-carousel::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    pointer-events: none;
+}
+
+.hero-carousel::before {
+    bottom: -20px;
+    height: 120px;
+    background: rgba(255, 255, 255, 0.42);
+    filter: blur(40px);
+    z-index: 2;
+}
+
+.hero-carousel::after {
+    bottom: 0;
+    height: 150px;
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(238, 238, 238, 0.58) 60%,
+        #eeeeee 100%
+    );
+    z-index: 3;
+}
+
+.hero-track {
+    display: flex;
+    height: 100%;
+    transition: transform 0.55s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-slide {
+    min-width: 100%;
+    height: 100%;
+}
+
+.hero-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+    z-index: 4;
+}
+
+.hero-control.prev {
+    left: 18px;
+}
+
+.hero-control.next {
+    right: 18px;
+}
+
+.hero-dots {
+    position: absolute;
+    left: 50%;
+    bottom: 18px;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 4;
+}
+
+.hero-dot {
+    width: 11px;
+    height: 11px;
+    border: none;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.65);
+    cursor: pointer;
+}
+
+.hero-dot.active {
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.22);
+}
+
+.home-page {
+    width: 1240px;
+    max-width: calc(100% - 32px);
+    align-self: center;
+    margin: 0 auto;
+    padding: 0 0 40px;
+    background: transparent;
+}
+
+.home-category-sections {
+    margin-top: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.home-empty {
+    padding: 22px;
+    border-radius: 22px;
+    background-color: #fff;
+    color: #777;
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 900px) {
+    .home-page {
+        width: auto;
+        margin-top: 0;
+    }
+
+    .home-category-sections {
+        gap: 20px;
+    }
+
+    .hero-carousel {
+        height: 300px;
+    }
+
+    .hero-carousel::before {
+        bottom: -14px;
+        height: 78px;
+        filter: blur(24px);
+    }
+
+    .hero-carousel::after {
+        height: 90px;
+    }
+
+    .hero-control {
+        width: 38px;
+        height: 38px;
+        font-size: 20px;
+    }
+
+    .hero-dots {
+        bottom: 12px;
+        gap: 8px;
+    }
+
+    .hero-dot {
+        width: 9px;
+        height: 9px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-carousel {
+        height: 228px;
+    }
+
+    .hero-carousel::before {
+        bottom: -12px;
+        height: 60px;
+        filter: blur(18px);
+    }
+
+    .hero-carousel::after {
+        height: 74px;
+    }
+
+    .home-page {
+        max-width: calc(100% - 16px);
+        padding-bottom: 28px;
+    }
+}
+
+@media (max-width: 520px) {
+    .hero-carousel {
+        height: 196px;
+    }
+
+    .hero-control {
+        width: 34px;
+        height: 34px;
+        font-size: 18px;
+    }
+
+    .hero-control.prev {
+        left: 10px;
+    }
+
+    .hero-control.next {
+        right: 10px;
+    }
+}
